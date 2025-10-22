@@ -23,9 +23,7 @@ public class UIStepDefinitions {
         loginPage = new LoginPage();
         loginPage.emailInput.sendKeys(ConfigReader.getProperty("email"));
         loginPage.passwordInput.sendKeys(ConfigReader.getProperty("password")+ Keys.ENTER);
-
     }
-
 
     @And("close browser")
     public void closeBrowser() {

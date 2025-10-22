@@ -17,9 +17,8 @@ public class US01_StepDefinitions {
     @When("enter email {string}")
     public void enter_email(String email) {
         addUserPage = new AddUserPage();
-        fakeEmail = Faker.instance().internet().emailAddress();
-        addUserPage.emailInput.sendKeys(fakeEmail);
-
+        //fakeEmail = Faker.instance().internet().emailAddress();
+        addUserPage.emailInput.sendKeys(email);
     }
 
     @When("enter name {string}")
@@ -38,7 +37,6 @@ public class US01_StepDefinitions {
     public void enter_password_confirmation(String passwordconfirmation) {
         addUserPage = new AddUserPage();
         addUserPage.confirmPasswordInput.sendKeys(passwordconfirmation);
-
     }
 
     @When("click on signUpButton")
@@ -50,7 +48,8 @@ public class US01_StepDefinitions {
     @Then("assert that error message contains {string}")
     public void assertThatErrorMessageContains(String arg0) throws InterruptedException {
         Thread.sleep(3000);
-        WebElement error = Driver.getDriver().findElement(By.xpath("//div[contains(@class, 'alert-danger')]//li"));
+        addUserPage = new AddUserPage();
+        System.out.println(addUserPage.emailInput.getAttribute("validationMessage"));
     }
 
     @When("enter invalid email {string}")

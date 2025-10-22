@@ -12,7 +12,7 @@ import org.junit.runner.RunWith;
         },
         features = "src/test/resources/features",
         glue = "stepdefinitions",
-        tags = "@US01",
+        //tags = "@US05",
         dryRun = false
 )
 public class Runner {

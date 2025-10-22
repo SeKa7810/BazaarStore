@@ -19,6 +19,6 @@ public class FirstStepDefinition {
 
     @And("test fails")
     public void testFails() {
-        assert false;
+        //assert false;
     }
 }

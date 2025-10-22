@@ -28,10 +28,10 @@ public class AddUserPage {
     @FindBy(xpath = "//button[text()='Sign Up']")
     public WebElement signUpButton;
 
-    //@FindBy(xpath = "ul.error-messages li")
-    //public WebElement nameErrorMessage;
-
     @FindBy(xpath = "//div[contains(@class, 'alert-danger')]//li")
     List<WebElement> errorMessages;
+
+    @FindBy(xpath = "//button[text()='Log in']")
+    public WebElement loginButton;
 
 }

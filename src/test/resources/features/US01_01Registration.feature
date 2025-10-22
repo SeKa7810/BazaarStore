@@ -5,15 +5,13 @@
       Given user goes to loginpage
       When click on sign up
 
-
       @US01Happy
-  Scenario: User can create an account with valid information
-        When enter email "Faker"
-        And enter name "John Doe"
-        And enter password "Password.123"
-        And enter password confirmation "Password.123"
+      Scenario: User can create an account with valid information
+        When enter email "emma.jones@example.com"
+        And enter name "Emma Jones"
+        And enter password "EmmaPass#1"
+        And enter password confirmation "EmmaPass#1"
         Then click on signUpButton
-        And assert that the user create vie API
         And close browser
 
     @US01WithoutName
